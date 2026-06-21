@@ -1,8 +1,8 @@
 def calculo():
     while True:
-        número = float(input("Digite um número (Para sair apenas aperte enter) "))
-        calculador = input("forma de operar ")
-        numero = float(input("Digite o proximo número "))
+        número = float(input("Digite um número (Para sair apenas aperte enter): "))
+        calculador = input("forma de operar: ")
+        numero = float(input("Digite o proximo número: "))
         if calculador == "+":
             print(número + numero)
         elif calculador == "x":
