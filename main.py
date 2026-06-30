@@ -11,7 +11,7 @@ def calculo():
             print (número - numero)
         elif calculador == ":":
             divisão = número / numero
-            print (f"{divisão:.2}")
+            print (f"{divisão:2}")
 
 while True:
     try:
